@@ -4,23 +4,23 @@ I’m currently working on PoC staging environments, server hardware setups, and
 
 # 💻 Tech Stack:
 **Virtualization, OS & Networking:**<br>
-![Proxmox](https://img.shields.io/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white)
-![Linux](https://img.shields.io/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Windows Server](https://img.shields.io/Windows%20Server-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![MikroTik](https://img.shields.io/MikroTik-293239?style=for-the-badge&logo=mikrotik&logoColor=white)
-![Cisco / L2-L3](https://img.shields.io/L2%2FL3%20%26%20DPDK-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![MikroTik](https://img.shields.io/badge/MikroTik-293239?style=for-the-badge&logo=mikrotik&logoColor=white)
+![Cisco / L2-L3](https://img.shields.io/badge/L2%2FL3%20%26%20DPDK-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
 
 **Automation, Containers & Databases:**<br>
-![OpenTofu](https://img.shields.io/OpenTofu-FFDA18?style=for-the-badge&logo=opentofu&logoColor=black)
-![Ansible](https://img.shields.io/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
-![Docker](https://img.shields.io/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Postgres](https://img.shields.io/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![Zabbix](https://img.shields.io/Zabbix-D40000?style=for-the-badge&logo=zabbix&logoColor=white)
+![OpenTofu](https://img.shields.io/badge/OpenTofu-FFDA18?style=for-the-badge&logo=opentofu&logoColor=black)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
+![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+![Zabbix](https://img.shields.io/badge/Zabbix-D40000?style=for-the-badge&logo=zabbix&logoColor=white)
 
 **Scripting:**<br>
-![Python](https://img.shields.io/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![PowerShell](https://img.shields.io/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white)
-![Bash Script](https://img.shields.io/bash_script-%23121011.svg?style=for-the-badge&logo=gnubash&logoColor=white)
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white)
+![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnubash&logoColor=white)
 
 
 # 📊 GitHub Stats:
